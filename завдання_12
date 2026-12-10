@@ -1,0 +1,18 @@
+#include <math.h>
+
+double calc_value(int x)
+{
+    if (x > 0)
+    {
+        // Приведення x до double гарантує обчислення без втрати дробової частини
+        return sqrt((double)x);
+    }
+    else if (x < 0)
+    {
+        return (double)x * (double)x;
+    }
+    else
+    {
+        return -1.0;
+    }
+}
