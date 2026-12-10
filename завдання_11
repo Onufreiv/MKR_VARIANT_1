@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main(void)
+{
+    unsigned int a, b, c;
+    unsigned int product;
+
+    srand((unsigned int)time(NULL));
+
+    a = (unsigned int)(rand() % 20 + 1);
+    b = (unsigned int)(rand() % 20 + 1);
+    c = (unsigned int)(rand() % 20 + 1);
+
+    product = a * b * c;
+
+    printf("Generated values: a = %u, b = %u, c = %u\n", a, b, c);
+    printf("Product = %u\n", product);
+
+    return 0;
+}
